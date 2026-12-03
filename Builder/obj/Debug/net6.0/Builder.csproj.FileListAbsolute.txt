@@ -1,0 +1,14 @@
+D:\Уник\OOP\Lab 5\Lab5\Builder\bin\Debug\net6.0\Builder.exe
+D:\Уник\OOP\Lab 5\Lab5\Builder\bin\Debug\net6.0\Builder.deps.json
+D:\Уник\OOP\Lab 5\Lab5\Builder\bin\Debug\net6.0\Builder.runtimeconfig.json
+D:\Уник\OOP\Lab 5\Lab5\Builder\bin\Debug\net6.0\Builder.dll
+D:\Уник\OOP\Lab 5\Lab5\Builder\bin\Debug\net6.0\Builder.pdb
+D:\Уник\OOP\Lab 5\Lab5\Builder\obj\Debug\net6.0\Builder.GeneratedMSBuildEditorConfig.editorconfig
+D:\Уник\OOP\Lab 5\Lab5\Builder\obj\Debug\net6.0\Builder.AssemblyInfoInputs.cache
+D:\Уник\OOP\Lab 5\Lab5\Builder\obj\Debug\net6.0\Builder.AssemblyInfo.cs
+D:\Уник\OOP\Lab 5\Lab5\Builder\obj\Debug\net6.0\Builder.csproj.CoreCompileInputs.cache
+D:\Уник\OOP\Lab 5\Lab5\Builder\obj\Debug\net6.0\Builder.dll
+D:\Уник\OOP\Lab 5\Lab5\Builder\obj\Debug\net6.0\refint\Builder.dll
+D:\Уник\OOP\Lab 5\Lab5\Builder\obj\Debug\net6.0\Builder.pdb
+D:\Уник\OOP\Lab 5\Lab5\Builder\obj\Debug\net6.0\Builder.genruntimeconfig.cache
+D:\Уник\OOP\Lab 5\Lab5\Builder\obj\Debug\net6.0\ref\Builder.dll
